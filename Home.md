@@ -5,4 +5,4 @@ amount of money to use and either deposit or withdraw that amount with the butto
 
 The application is done in Java and Swing, also with the help of WindowBuilder to make a working UI.
 
----
+
